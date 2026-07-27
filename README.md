@@ -317,6 +317,7 @@
 
 - 房间 = Fáng Jiān = room
 - 房子 = Fáng Zǐ = house, building
+- 厨房 = Chú Fáng = kitchen
 
 ### Еда, приготовление еды (饭 - meal, food)
 
